@@ -1,0 +1,6 @@
+{
+  "name": "MediCare Secure",
+  "description": "Secure Hospital Appointment Management System with role-based dashboards, QR check-in, digital queue management, WebRTC video consultations, and a standalone Python FastAPI + PostgreSQL backend.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
